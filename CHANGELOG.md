@@ -4,6 +4,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Apply updates from plugin template 2.7.0
+
 ## [1.0.0] - 2025-12-30
 
 ### Added

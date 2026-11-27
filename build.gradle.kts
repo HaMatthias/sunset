@@ -14,6 +14,12 @@ plugins {
 group = "com.github.hamatthias.sunset"
 version = "1.1.0"
 
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
 // Set the JVM language level used to build the project.
 kotlin {
     jvmToolchain(21)
@@ -37,7 +43,7 @@ dependencies {
 
     // IntelliJ Platform Gradle Plugin Dependencies Extension - read more: https://plugins.jetbrains.com/docs/intellij/tools-intellij-platform-gradle-plugin-dependencies-extension.html
     intellijPlatform {
-        intellijIdea("2026.1.4")
+        intellijIdea("2026.3.0.1")
         testFramework(TestFrameworkType.Platform)
     }
 }
